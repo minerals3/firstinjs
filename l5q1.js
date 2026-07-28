@@ -1,21 +1,26 @@
+// let c = 0;
 // function vowel(str){
 //     for(let i of str){
 //         if(i == 'a' || i=='e' || i=='i' || i=='o' || i=='u'){
-//             console.log(i);
+//             c++;
 //         }
 //     }
+//      return c;
 // }
 
 // let str = prompt("Enter a string");
-// vowel(str);
+// console.log(vowel(str));
 
+let c = 0;
 let vowels = (str) => {
     for(let i of str){
         if(i == 'a' || i=='e' || i=='i' || i=='o' || i=='u'){
-            console.log(i);
+            c++;
         }
     }
-}
+    return c;
+};
 
 let str = prompt("LALAL");
-vowels(str);
+let vo = vowels(str);
+console.log(vo);
